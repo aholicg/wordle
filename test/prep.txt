@@ -1,0 +1,10 @@
+"self" is like "this" in java.
+
+use set bc prevent duplicate. set()'s performance is O(1) bc sets in Python are implemented using hash table -> when checking for an item in a set, Python applies hash function to that letter to instantly compute specific memory address.
+
+state loop từ đầu đến cuối secret word trước, mỗi loop kiểm tra xem letter đó có trong guessed không. Vì vậy thứ tự letter giữ được đúng.
+
+in guess(self, letter), 
+"is_valid, _=self.is_valid_input(letter)"dấu "_" có nghĩa là nhận vào 1 input. Ở đây, vì self_is_valid_input() là hàm trước đó, trả về 1 bool, 1 string mặc định rỗng trong trường hợp không có lỗi gì.
+
+use json for wordlist instead of other format because key-value (topics)

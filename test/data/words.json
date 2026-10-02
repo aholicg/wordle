@@ -1,0 +1,18 @@
+{
+  "animals": [
+    "elephant", "giraffe", "kangaroo", "penguin", "dolphin", "cheetah",
+    "rhinoceros", "hippopotamus", "crocodile", "alligator", "chimpanzee", "gorilla"
+  ],
+  "professions": [
+    "engineer", "doctor", "teacher", "astronaut", "scientist", "programmer",
+    "architect", "musician", "mechanic", "detective", "electrician", "plumber"
+  ],
+  "technology": [
+    "computer", "smartphone", "internet", "database", "algorithm", "software",
+    "hardware", "keyboard", "monitor", "processor", "network", "server"
+  ],
+  "countries": [
+    "australia", "brazil", "canada", "denmark", "egypt", "france",
+    "germany", "hungary", "india", "japan", "kenya", "mexico"
+  ]
+}
